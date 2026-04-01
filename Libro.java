@@ -70,7 +70,8 @@ public class Libro {
 
 	public boolean prestamo() {
 
-	    if (ejemplares > 0) {
+	    if (ejemplares >+
+	    		 0) {
 	        ejemplares--;
 	        return true;
 	    }
