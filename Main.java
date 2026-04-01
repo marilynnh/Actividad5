@@ -4,7 +4,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		
-		//Libro 1 (constructor vacio)
+    	//Libro 1 (constructor vacio)
 		Libro Libro1 = new Libro();
 		
 		System.out.println("Libro 1");
@@ -14,26 +14,32 @@ public class Main {
         Libro1.setEjemplares(1);
 	
         //LIBRO 2 (COPIA)
+        System.out.println("Libro 2");
         Libro Libro2 = new Libro(Libro1);
         
         //LIBRO 3 (CON PARAMETROS)
+        System.out.println("Libro 3");
         Libro Libro3 = new Libro("Coraline","Neil Gaiman",234950000 , 11);
         
 	    //LIBRO 4 (CON PARAMETROS)
+        System.out.println("Libro 4");
         Libro Libro4 = new Libro("Romeo y Julieta","Shekepears",1234567890 , 5);
         
         //LIBRO 5 (SIN PARAMETROS)
+        System.out.println("Libro 5");
         Libro Libro5 = new Libro();
 		Libro5.setAutor("Aaron Beauregard´s");
         Libro5.setTitulo("Playground");
         Libro5.setCodigo(293843985);
         Libro5.setEjemplares(20);
         
-      
-          //prestamo
+      System.out.println("PEDIDO");
+         
+      //prestamo
         
-        System.out.println("Ejemplares antes del préstamo: " + Libro2.getEjemplares());
-
+        System.out.println("Cliente desea el libro:");
+        Libro2.mostrarDatos();
+       
         if (Libro2.prestamo()) {
 
             System.out.println("Préstamo realizado correctamente");
