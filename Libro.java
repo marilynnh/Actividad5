@@ -1,17 +1,17 @@
 package actividad5_orellana;
 
 public class Libro {
-	String titulo;
-	String autor;
-	int codigo;
-	int ejemplares;
-    boolean prestamo;
-    boolean devolucion; 
-	
-	
+
+	private String titulo;
+	private String autor;
+	private int codigo;
+	private int ejemplares;
+	private boolean prestamo;
+	private boolean devolucion;
+
 	// contructor vacio
-	
-    public Libro() {
+
+	public Libro() {
 
 	}
 
@@ -70,30 +70,28 @@ public class Libro {
 
 	public boolean prestamo() {
 
-	    if (ejemplares >+
-	    		 0) {
-	        ejemplares--;
-	        return true;
-	    }
+		if (this.ejemplares > 0) {
+			this.ejemplares--;
+			return true;
+		}
 
-	    return false;
-	    
+		return false;
+
 	}
-	
+
 	public void devolucion() {
- 
-		ejemplares++;
+		System.out.println("Se ha devuelto");
+		this.ejemplares++;
 	}
 
-    // Mostrar datos
-    public void mostrarDatos() {
+	public void mostrarDatos() {
 
-        System.out.println("Título: " + titulo);
-        System.out.println("Autor: " + autor);
-        System.out.println("Codigo: " + codigo);
-        System.out.println("Ejemplares disponibles: " + ejemplares);
-        System.out.println("---------------------------");
+		System.out.println("Título: " + titulo);
+		System.out.println("Autor: " + autor);
+		System.out.println("Codigo: " + codigo);
+		System.out.println("Ejemplares disponibles: " + ejemplares);
+		System.out.println("---------------------------");
 
-    }
-    
+	}
+
 }
